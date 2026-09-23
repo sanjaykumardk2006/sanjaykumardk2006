@@ -12,9 +12,11 @@ Building modern web applications and solving real-world problems through technol
 
 ## 👨‍💻 ABOUT ME
 
-I'm **Sanjay Kumar D K**, a Computer Science Engineering student and aspiring **Full Stack Developer**.
+I'm a third-year BE Computer Science student with a strong interest in Full Stack Development and emerging technologies. I’m passionate about building practical, user-friendly applications and continuously improving my technical and problem-solving skills.
 
-I enjoy building modern, responsive web applications and working with frontend, backend, databases, and APIs.
+I have worked on projects across web development, machine learning, and IoT, giving me exposure to different areas of software development.
+
+🎯 Goal: To become a skilled Full Stack Developer and contribute to meaningful, real-world software solutions.
 
 Currently focusing on improving my skills in:
 
@@ -29,8 +31,9 @@ Currently focusing on improving my skills in:
 
 ### 💼 Freelancer Hub
 
-A full-stack freelancer marketplace that connects clients and freelancers.
-
+An online platform connecting businesses with skilled freelancers.
+Clients can post jobs with requirements and budgets, while freelancers can browse and apply for projects.
+It simplifies the hiring process from job posting to proposal review and project assignment.
 **Tech Stack:** React • Node.js • Express.js • MongoDB
 
 🔗 [Live Demo](https://freelancer-hubb.vercel.app/)
