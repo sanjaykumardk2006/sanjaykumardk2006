@@ -1,278 +1,193 @@
-
-<!-- ================================================= -->
-<!--                  PROFILE HEADER                   -->
-<!-- ================================================= -->
-
-<div align="center">
-
-# 👋 SANJAYKUMAR D K
-
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=25&pause=1000&color=3B82F6&center=true&vCenter=true&width=650&lines=Hi%2C+I'm+Sanjay+Kumar;Aspiring+Full+Stack+Developer;Building+Modern+Web+Applications;Always+Learning+New+Technologies" />
-</p>
-
-### FULL STACK DEVELOPER
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=00F7A5&center=true&vCenter=true&width=650&lines=Building+Modern+Web+Applications;Exploring+Machine+Learning;Developing+IoT+Solutions;Always+Learning+and+Improving" alt="Typing SVG" />
-
-<p>
-Building modern web applications and solving
-real-world problems through technology.
-</p>
-
-</div>
-
+::: {align="center"}
+👋 Hi, I'm [SANJAYKUMAR D K]{style="color:#3B82F6"}
+`<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=38BDF8&center=true&vCenter=true&width=650&lines=Aspiring+Full+Stack+Developer;Building+Modern+Web+Applications;Exploring+Machine+Learning;Developing+IoT+Solutions" alt="Typing SVG" />`{=html}
+Third-year BE Computer Science Student · Aspiring Full Stack
+Developer
+Building modern web applications and solving real-world problems through
+technology.
+![Portfolio](https://img.shields.io/badge/Portfolio-Visit-2563EB?style=for-the-badge&logo=vercel&logoColor=white)
+![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)
+![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github)
+:::
 ---
-
-<!-- ================================================= -->
-<!--                    ABOUT ME                       -->
-<!-- ================================================= -->
-
-<h2 align="center">👨‍💻 ABOUT ME</h2>
-
-<div align="center">
-
-A third-year BE Computer Science student passionate about
-Full Stack Development and emerging technologies.
-
-</div>
-
-<br/>
-
-<table width="100%">
-<tr>
-<td width="50%" valign="top">
-
-<details>
-<summary><b>🎓 Education</b></summary>
-<br/>
-
-- Third-year BE Computer Science student.
-- Interested in software engineering.
-- Focused on continuous learning.
-
-</details>
-
-<details>
-<summary><b>💡 Interests</b></summary>
-<br/>
-
-- Full Stack Development
-- Machine Learning
-- Internet of Things
-- Problem Solving
-
-</details>
-
-</td>
-<td width="50%" valign="top">
-
-<details>
-<summary><b>⚡ Strengths</b></summary>
-<br/>
-
-- Quick Learning
-- Problem Solving
-- Teamwork
-- Adaptability
-
-</details>
-
-<details>
-<summary><b>🏆 Achievement</b></summary>
-<br/>
-
-- Scored **92% in NPTEL Examination**.
-- Hands-on experience through projects.
-
-</details>
-
-</td>
-</tr>
-</table>
-
-<details>
-<summary><b>🎯 Current Focus & Goals</b></summary>
-<br/>
-
-- Full Stack Development
-- Data Structures & Algorithms
-- Docker
-- Machine Learning
-- Building scalable software solutions
-
-**My Goal:** To become a skilled Full Stack Developer and contribute to meaningful, real-world software solutions.
-
-</details>
-
----
-
-<!-- ================================================= -->
-<!--                     PROJECTS                      -->
-<!-- ================================================= -->
-
-
-<h2 align="center">🚀 My Projects</h2>
-
+👨‍💻 About Me
+```{=html}
 <table>
+```
+```{=html}
 <tr>
-<td width="50%">
-<h3 align="center">Freelancer Hub</h3>
-<p align="center">
-A platform connecting businesses with skilled freelancers.
-</p>
-<p align="center">
-React • Node.js • Express • MongoDB
-</p>
-<p align="center">
-<a href="https://freelancer-hubb.vercel.app/">Live Demo</a>
-</p>
+```
+```{=html}
+<td width="58%" valign="top">
+```
+Who I Am
+I'm a third-year BE Computer Science student passionate about Full Stack
+Development and emerging technologies. I enjoy building practical,
+user-friendly applications and continuously improving my technical and
+problem-solving skills.
+🎓 Education: BE Computer Science and Engineering
+🚀 Career Goal: Full Stack Developer
+🧠 Interests: Web Development, Machine Learning, IoT
+🏆 Achievement: 92% in NPTEL Examination
+```{=html}
 </td>
-
-<td width="50%">
-<h3 align="center">Wastewater Treatment Analysis</h3>
-<p align="center">
-Machine learning project for water quality analysis using WQI.
-</p>
-<p align="center">
-Python • Pandas • Scikit-learn • Random Forest
-</p>
+```
+```{=html}
+<td width="42%" valign="top">
+```
+⚡ Quick Highlights
+💻 Full Stack Development
+🤖 Machine Learning
+🌐 Internet of Things
+🧩 Problem Solving
+🤝 Teamwork & Adaptability
+```{=html}
 </td>
+```
+```{=html}
 </tr>
-
-<tr>
-<td width="50%">
-<h3 align="center">KarVenSen</h3>
-<p align="center">
-Modern website for a drone technology startup.
-</p>
-<p align="center">
-React • JavaScript • CSS
-</p>
-<p align="center">
-<a href="https://karven.vercel.app/">Live Demo</a>
-</p>
-</td>
-
-<td width="50%">
-<h3 align="center">Fire Alarm System</h3>
-<p align="center">
-IoT-based fire detection and alert system.
-</p>
-<p align="center">
-ESP32 • Sensors • GSM • GPS
-</p>
-</td>
-</tr>
+```
+```{=html}
 </table>
-
+```
+🎯 Current Focus
+Full Stack Development
+Data Structures & Algorithms
+Docker and deployment
+Machine Learning
+Building scalable software solutions
 ---
-
-<!-- ================================================= -->
-<!--                    INTERNSHIP                     -->
-<!-- ================================================= -->
-
-<h2 align="center">💼 Internship Experience</h2>
-
-<div align="center">
-
-### Full Stack Developer Intern
-
-**COPTERCODE – IIT Madras Research Park**
-
+🧰 Tech Stack
+::: {align="center"}
+Frontend
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![Tailwind](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
+Backend & Database
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![Express.js](https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+Tools & Other Technologies
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Sanity](https://img.shields.io/badge/Sanity-F03E2F?style=for-the-badge&logo=sanity&logoColor=white)
+![Arduino](https://img.shields.io/badge/Arduino-00979D?style=for-the-badge&logo=arduino&logoColor=white)
+:::
+---
+💼 Internship Experience
+```{=html}
+<table>
+```
+```{=html}
+<tr>
+```
+```{=html}
+<td valign="top">
+```
+Full Stack Developer Intern
+COPTERCODE · IIT Madras Research Park
 📅 15-Day Internship
-
-</div>
-
-- Worked on real-world web application development.
-- Gained practical experience in frontend and backend development.
-- Worked with REST API integration.
-- Gained exposure to ERP applications.
-- Worked with Sanity CMS integration.
-
-<p align="center">
-  <b>Technologies:</b><br/>
-  React • JavaScript • Node.js • Express.js • Sanity CMS
-</p>
-
+Worked on real-world web application development.
+Gained practical experience in frontend and backend development.
+Worked with REST API integration.
+Gained exposure to ERP applications.
+Worked with Sanity CMS integration.
+Technologies: React · JavaScript · Node.js · Express.js · Sanity CMS
+```{=html}
+</td>
+```
+```{=html}
+</tr>
+```
+```{=html}
+</table>
+```
 ---
-
-<!-- ================================================= -->
-<!--                GITHUB CONTRIBUTIONS               -->
-<!-- ================================================= -->
-
-<h2 align="center">🐍 CONTRIBUTION JOURNEY</h2>
-
-<div align="center">
-
-My coding journey, one contribution at a time.
-
-<picture>
-  <source media="(prefers-color-scheme: dark)"
-    srcset="https://raw.githubusercontent.com/sanjaykumardk2006/sanjaykumardk2006/output/github-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)"
-    srcset="https://raw.githubusercontent.com/sanjaykumardk2006/sanjaykumardk2006/output/github-snake.svg" />
-  <img alt="GitHub Contribution Snake Animation"
-    src="https://raw.githubusercontent.com/sanjaykumardk2006/sanjaykumardk2006/output/github-snake.svg"
-    width="100%" />
-</picture>
-
-</div>
-
+🚀 Featured Projects
+```{=html}
+<table>
+```
+```{=html}
+<tr>
+```
+```{=html}
+<td width="50%" valign="top">
+```
+🌐 Freelancer Hub
+A platform connecting businesses with skilled freelancers. Clients can
+post jobs and freelancers can browse and apply.
+Tech: React · Node.js · Express · MongoDB
+🔗 Live Demo
+```{=html}
+</td>
+```
+```{=html}
+<td width="50%" valign="top">
+```
+💧 Wastewater Treatment Analysis
+Machine learning project that analyzes wastewater quality and classifies
+water using Water Quality Index (WQI).
+Tech: Python · Pandas · Scikit-learn · Random Forest
+```{=html}
+</td>
+```
+```{=html}
+</tr>
+```
+```{=html}
+<tr>
+```
+```{=html}
+<td width="50%" valign="top">
+```
+🚁 KarVenSen
+A modern website for an IT startup focused on drone technologies.
+Tech: React · JavaScript · CSS
+🔗 Live Demo
+```{=html}
+</td>
+```
+```{=html}
+<td width="50%" valign="top">
+```
+🔥 Fire Alarm System
+An IoT-based fire detection and alert system using sensors and
+communication modules.
+Tech: ESP32 · Sensors · GSM · GPS
+```{=html}
+</td>
+```
+```{=html}
+</tr>
+```
+```{=html}
+</table>
+```
 ---
-
-<!-- ================================================= -->
-<!--                    CONTACT ME                     -->
-<!-- ================================================= -->
-
-
-<h2 align="center">📬 Connect With Me</h2>
-
-<p align="center">
-  <a href="https://www.linkedin.com/in/sanjaykumar-24csr264/">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin"/>
-  </a>
-  <a href="https://github.com/sanjaykumardk2006">
-    <img src="https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge&logo=github"/>
-  </a>
-  <a href="https://sanjay24.vercel.app/">
-    <img src="https://img.shields.io/badge/Portfolio-Visit-3B82F6?style=for-the-badge&logo=vercel"/>
-  </a>
-  <a href="https://leetcode.com/u/SANJAYKUMAR_24CSR264/">
-    <img src="https://img.shields.io/badge/LeetCode-Profile-orange?style=for-the-badge&logo=leetcode"/>
-  </a>
-</p>
-
-<p align="center">
-  <i>Let's connect, collaborate, and build something meaningful!</i>
-</p>
-
-
-<h2 align="center">📊 GitHub Statistics</h2>
-
-<p align="center">
-  <img
-    src="https://github-readme-stats.vercel.app/api?username=sanjaykumardk2006&show_icons=true&theme=dark&hide_border=true"
-    height="165"
-  />
-  <img
-    src="https://github-readme-stats.vercel.app/api/top-langs/?username=sanjaykumardk2006&layout=compact&theme=dark&hide_border=true"
-    height="165"
-  />
-</p>
-
-<h2 align="center">🔥 Contribution Streak</h2>
-
-<p align="center">
-  <img
-    src="https://streak-stats.demolab.com?user=sanjaykumardk2006&theme=dark&hide_border=true"
-    alt="GitHub Streak Stats"
-  />
-</p>
-
-
-
-
-<!-- ================================================= -->
-<!--                    END README                     -->
-<!-- ================================================= -->
+📊 GitHub Statistics
+::: {align="center"}
+`<img height="170" src="https://github-readme-stats.vercel.app/api?username=sanjaykumardk2006&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=38BDF8&icon_color=38BDF8" alt="GitHub statistics" />`{=html}
+`<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sanjaykumardk2006&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=38BDF8" alt="Most used languages" />`{=html}
+`<img width="70%" src="https://streak-stats.demolab.com?user=sanjaykumardk2006&theme=tokyonight&hide_border=true&background=0D1117&ring=38BDF8&fire=38BDF8&currStreakLabel=38BDF8" alt="GitHub contribution streak" />`{=html}
+:::
+---
+🐍 Contribution Journey
+::: {align="center"}
+`<img src="https://raw.githubusercontent.com/sanjaykumardk2006/sanjaykumardk2006/output/github-snake-dark.svg" alt="GitHub contribution snake animation" width="100%" />`{=html}
+:::
+---
+📬 Connect With Me
+::: {align="center"}
+![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)
+![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github)
+![Portfolio](https://img.shields.io/badge/Portfolio-Visit-2563EB?style=for-the-badge&logo=vercel)
+![LeetCode](https://img.shields.io/badge/LeetCode-Profile-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)
+`<br/>`{=html}
+✨ Let's connect, collaborate, and build something meaningful!
+:::
