@@ -271,13 +271,6 @@ My coding journey, one contribution at a time.
 </p>
 
 
-<p align="center">
-  <img
-    src="https://raw.githubusercontent.com/sanjaykumardk2006/sanjaykumardk2006/output/github-snake-dark.svg"
-    alt="GitHub Contribution Snake"
-    width="100%"
-  />
-</p>
 
 
 <!-- ================================================= -->
