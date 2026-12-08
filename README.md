@@ -316,6 +316,30 @@ Let's connect and build something meaningful!
 
 </div>
 
+
+<h2 align="center">📊 GitHub Statistics</h2>
+
+<p align="center">
+  <img
+    src="https://github-readme-stats.vercel.app/api?username=sanjaykumardk2006&show_icons=true&theme=dark&hide_border=true"
+    height="165"
+  />
+  <img
+    src="https://github-readme-stats.vercel.app/api/top-langs/?username=sanjaykumardk2006&layout=compact&theme=dark&hide_border=true"
+    height="165"
+  />
+</p>
+
+<h2 align="center">🔥 Contribution Streak</h2>
+
+<p align="center">
+  <img
+    src="https://streak-stats.demolab.com?user=sanjaykumardk2006&theme=dark&hide_border=true"
+    alt="GitHub Streak Stats"
+  />
+</p>
+
+
 <p align="center">
   <img
     src="https://raw.githubusercontent.com/sanjaykumardk2006/sanjaykumardk2006/output/github-snake-dark.svg"
@@ -323,6 +347,7 @@ Let's connect and build something meaningful!
     width="100%"
   />
 </p>
+
 
 <!-- ================================================= -->
 <!--                    END README                     -->
