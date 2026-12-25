@@ -41,7 +41,7 @@ It simplifies the hiring process from job posting to proposal review and project
 ---
 
 
-### 💧 Wastewater Treatment Analysis
+###  Wastewater Treatment Analysis
 
 A machine-learning project for analyzing wastewater quality and classifying water based on Water Quality Index.
 
@@ -49,7 +49,7 @@ A machine-learning project for analyzing wastewater quality and classifying wate
 
 ---
 
-### 🚁 KarVenSen
+###  KarVenSen
 
 A modern web application developed for an IT startup focused on drone technologies.
 
@@ -59,7 +59,7 @@ A modern web application developed for an IT startup focused on drone technologi
 
 ---
 
-### 🔥 Fire Alarm System
+###  Fire Alarm System
 
 An IoT-based fire detection and alert system using sensors and communication modules.
 
@@ -67,7 +67,7 @@ An IoT-based fire detection and alert system using sensors and communication mod
 
 ---
 
-## 💼 INTERNSHIP
+##  INTERNSHIP
 
 ### Full Stack Developer Intern — COPTERCODE
 
@@ -85,7 +85,7 @@ Worked with:
 
 ---
 
-## 📫 CONTACT ME
+##  CONTACT ME
 
 <div align="center">
 
