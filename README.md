@@ -4,7 +4,7 @@
 
 ### FULL STACK DEVELOPER
 
-Building modern web applications and solving real-world problems through technology.
+Building modern web applications and solving real-world 
 
 </div>
 
