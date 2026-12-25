@@ -1,6 +1,6 @@
 <div align="center">
 
-# 👋 SANJAYKUMAR D K
+#  SANJAYKUMAR D K
 
 ### FULL STACK DEVELOPER
 
