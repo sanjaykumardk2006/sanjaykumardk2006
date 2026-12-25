@@ -10,13 +10,13 @@ Building modern web applications and solving real-world problems.
 
 ---
 
-## 👨‍💻 ABOUT ME
+##  ABOUT ME
 
 I'm a third-year BE Computer Science student with a strong interest in Full Stack Development and emerging technologies. I’m passionate about building practical, user-friendly applications and continuously improving my technical and problem-solving skills.
 
 I have worked on projects across web development, machine learning, and IoT, giving me exposure to different areas of software development.
 
-🎯 Goal: To become a skilled Full Stack Developer and contribute to meaningful, real-world software solutions.
+ Goal: To become a skilled Full Stack Developer and contribute to meaningful, real-world software solutions.
 
 Currently focusing on improving my skills in:
 
@@ -27,9 +27,9 @@ Currently focusing on improving my skills in:
 
 ---
 
-## 🚀 PROJECTS
+##  PROJECTS
 
-### 💼 Freelancer Hub
+###  Freelancer Hub
 
 An online platform connecting businesses with skilled freelancers.
 Clients can post jobs with requirements and budgets, while freelancers can browse and apply for projects.
